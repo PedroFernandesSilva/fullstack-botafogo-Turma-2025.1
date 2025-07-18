@@ -1,0 +1,10 @@
+<script>
+    var numero = 0;
+    do {
+        numero++;
+    } 
+    while (numero < 10);
+
+    alert(numero)
+
+</script>
