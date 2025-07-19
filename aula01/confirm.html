@@ -1,4 +1,4 @@
-<!-- <script>
+<script>
     decisao = confirm("Clique em um botão!");
 
     if (decisao){
@@ -6,7 +6,10 @@
         else {
             alert("Você clicou no botão CANCELAR, \n"+"porque foi retornado o valor: "+decisao)
         }
-</script> -->
+</script> 
+
+
+
 
 <script>
 let continuar = true;
@@ -16,4 +19,57 @@ while (continuar) {
     
     continuar = confirm(limite + " é seu número limite. Quer executar novamente?");
 }
+</script>
+
+
+
+<script>
+    var separador = ', ';
+
+    limite = prompt("Digite o limite... ");
+
+    for(i = 1; i <= limite; i ++){
+        if(i == limite){
+            separador = ".";
+        }
+        document.write(i + separador);
+    }
+</script>
+
+
+
+<script>
+    var separador = ', ';
+
+do {
+    limite = prompt("Digite o limite... ");
+
+    for(i = 1; i <= limite; i ++){
+        if(i == limite){
+            separador = ".";
+        }
+        document.write(i + separador);
+    }
+} while(confirm("deseja executar novamente?"));
+</script>
+
+<script>
+
+do {
+    var separador = ', ';
+    var x ="";
+
+    limite = prompt("Digite o limite... ");
+
+    for(i = 1; i <= limite; i ++){
+        if(i == limite){
+            separador = ".";
+        }
+        x = x + i + separador;
+        
+    }
+
+    alert(x);
+
+} while(confirm("deseja executar novamente?"));
 </script>

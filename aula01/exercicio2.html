@@ -1,0 +1,24 @@
+time1
+time2
+resultado
+gol1
+gol2
+
+<script>
+    var continuar=true;
+    while(continuar) {
+        time1 = prompt("Digite o nome do primeiro time:");
+        time2 = prompt("Digite o nome do segundo time:");
+        gol1 = parseInt(prompt("Quantos gols o " + time1 + " fez?"));
+        gol2 = parseInt(prompt("Quantos gols o " + time2 + " fez?"));
+        placar = time1 + " " + gol1 + " x " + gol2 + " " + time2
+        resultado = placar + "\n" +
+                   "Resultado: " + (gol1 > gol2 ? time1 + " venceu!" : 
+                                    gol1 < gol2 ? time2 + " venceu!" : 
+                                    "Empate!");
+        alert("Placar: " + placar + "\n" + resultado);
+        continuar = confirm("Deseja calcular novamente?");
+    }
+
+
+</script>
